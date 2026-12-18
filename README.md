@@ -1,6 +1,7 @@
 # Spatial Intelligence Literature
 
 ## Recent
+* [Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges](https://spatial-agi.github.io/) [arXiv, 2026]
 * [THEORY OF SPACE: CAN FOUNDATION MODELS CON-STRUCT SPATIAL BELIEFS THROUGH ACTIVE EXPLORATION?](https://arxiv.org/pdf/2602.07055) [ICLR'26]
 * [SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence](https://arxiv.org/pdf/2611.36849) [arXiv, 2026]
 * [Mind Meets Space: Rethinking Agentic Spatial Intelligence from a Neuroscience-inspired Perspective](https://arxiv.org/pdf/2509.09154) [arXiv, 2025]
