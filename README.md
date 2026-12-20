@@ -8,6 +8,7 @@
   
 ## Classics
 * [The Extended Mind](https://www.alice.id.tue.nl/references/clark-chalmers-1998.pdf) [Oxford Press, The Analysis Committee, 1998]
+* [The intelligent use of space](https://www.sciencedirect.com/science/article/pii/000437029400017U) [ScienceDirect, Computational Research on Interaction and Agency, 1992]
 * [The Computer for the 21st Century](https://dl.acm.org/doi/epdf/10.1145/329124.329126) [ACM SIGMOBILE & Scientific American 1991]
 * [Man-Computer Symbiosis](https://worrydream.com/refs/Licklider_1960_-_Man-Computer_Symbiosis.pdf) [IRE TRANSACTIONS ON HUMAN FACTORS IN ELECTRONICS, 1960]
 * [Computing Machinery and Intelligence](https://phil415.pbworks.com/f/TuringComputing.pdf) [Oxford Press, Mind Association, 1950]
